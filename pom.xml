@@ -52,7 +52,7 @@
             <dependency>
                 <groupId>com.github.ulisesbocchio</groupId>
                 <artifactId>jasypt-spring-boot-starter</artifactId>
-                <version>5.0.0</version>
+                <version>6.0.0</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
